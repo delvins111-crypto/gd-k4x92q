@@ -1,0 +1,101 @@
+{
+  "updated": 1796512322712,
+  "items": [
+    {
+      "t": "2026-12-01T22:00:00.0000000+07:00",
+      "title": "ISM Manufacturing PMI",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "55.0",
+      "previous": "55.5",
+      "revision": "",
+      "better": 0,
+      "topic": "ism"
+    },
+    {
+      "t": "2026-12-01T22:00:00.0000000+07:00",
+      "title": "JOLTS Job Openings",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "7.44M",
+      "previous": "7.52M",
+      "revision": "",
+      "better": 0,
+      "topic": "jolts"
+    },
+    {
+      "t": "2026-12-03T22:00:00.0000000+07:00",
+      "title": "ISM Services PMI",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "54.6",
+      "previous": "54.5",
+      "revision": "",
+      "better": 0,
+      "topic": "ism"
+    },
+    {
+      "t": "2026-12-04T20:30:00.0000000+07:00",
+      "title": "Average Hourly Earnings m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "revision": "",
+      "better": 0,
+      "topic": "nfp"
+    },
+    {
+      "t": "2026-12-04T20:30:00.0000000+07:00",
+      "title": "Non-Farm Employment Change",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "92K",
+      "previous": "165K",
+      "revision": "",
+      "better": 0,
+      "topic": "nfp"
+    },
+    {
+      "t": "2026-12-04T20:30:00.0000000+07:00",
+      "title": "Unemployment Rate",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "revision": "",
+      "better": 0,
+      "topic": "nfp"
+    },
+    {
+      "t": "2026-12-04T22:00:00.0000000+07:00",
+      "title": "Prelim UoM Consumer Sentiment",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "53.4",
+      "previous": "51.0",
+      "revision": "",
+      "better": 0,
+      "topic": "sentiment"
+    },
+    {
+      "t": "2026-12-04T22:00:00.0000000+07:00",
+      "title": "Prelim UoM Inflation Expectations",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "",
+      "previous": "4.3%",
+      "revision": "",
+      "better": 0,
+      "topic": "sentiment"
+    }
+  ]
+}

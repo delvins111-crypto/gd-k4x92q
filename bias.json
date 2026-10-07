@@ -1,0 +1,40 @@
+{
+  "bias": "bearish",
+  "strength": "moderate",
+  "score": -43,
+  "price": 3794.59,
+  "updated": 1796512229000,
+  "components": [
+    {
+      "name": "Real yields (20d)",
+      "value": "+30 bp",
+      "s": -1.0
+    },
+    {
+      "name": "Dollar index (20d)",
+      "value": "+3.3%",
+      "s": -1.0
+    },
+    {
+      "name": "Trend",
+      "value": "Below 50d & 200d",
+      "s": -1.0
+    },
+    {
+      "name": "Momentum (5d)",
+      "value": "+3.9%",
+      "s": 1.0
+    },
+    {
+      "name": "News flow (72h)",
+      "value": "14 bearish / 40 bullish",
+      "s": 0.541
+    },
+    {
+      "name": "Fund positioning",
+      "value": "11th pct (3y)",
+      "s": 0.0
+    }
+  ],
+  "flip": "RBI Tells Gold Lenders To Make Jewellery Auctions A Last Resort, Urges Borrower Relief. Markets haven't traded since this headline yet. Watch the reaction at the open."
+}

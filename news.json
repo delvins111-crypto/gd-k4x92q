@@ -1,0 +1,118 @@
+{
+  "updated": 1796512322712,
+  "counts": {
+    "l5": 1,
+    "l4": 24,
+    "l3": 32,
+    "low": 9
+  },
+  "items": [
+    {
+      "t": "2026-12-04T15:46:27.0000000+00:00",
+      "title": "WH Sr. Adviser Hassett: Doesn't seem as though there's upward pressure for Fed hikes",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9880419/WH-Sr-Adviser-Hassett-Doesnt-seem-as-though-theres-upward-pressure-for-Fed-hikes.aspx?xy=rss",
+      "level": 5,
+      "kind": "Fed decision",
+      "topic": "fomc"
+    },
+    {
+      "t": "2026-12-05T18:49:02.0000000+00:00",
+      "title": "Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881638/Irans-Revolutionary-Guards-five-tankers-explode-after-illicit-oil-transfers-via-unauthorized-routes-near-Strait-of-Hormuz---Mehr.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-05T15:18:34.0000000+00:00",
+      "title": "Yemen's Houthi-run Al Masirah TV: Saudi Arabia strikes oil firm in Sanaa",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881565/Yemens-Houthi-run-Al-Masirah-TV-Saudi-Arabia-strikes-oil-firm-in-Sanaa.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-05T14:22:54.0000000+00:00",
+      "title": "Yemen's Houthis threaten to strike Riyadh's iconic Al-Faisaliah Tower",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881541/Yemens-Houthis-threaten-to-strike-Riyadhs-iconic-Al-Faisaliah-Tower.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-05T13:58:27.0000000+00:00",
+      "title": "Yemen’s Houthis: Farasan attack retaliates against Saudi strikes on Yemeni islands in Red Sea",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881523/Yemens-Houthis-Farasan-attack-retaliates-against-Saudi-strikes-on-Yemeni-islands-in-Red-Sea.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-05T13:53:26.0000000+00:00",
+      "title": "Doha: Aragchi says local debate over nuclear non-proliferation treaty stems from attacks on Iranian nuclear sites",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881521/Doha-Aragchi-says-local-debate-over-nuclear-non-proliferation-treaty-stems-from-attacks-on-Iranian-nuclear-sites.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "forecast"
+    },
+    {
+      "t": "2026-12-05T08:55:52.0000000+00:00",
+      "title": "Qatar energy minister Kaabi: closure of Strait of Hormuz has caused Qatar billions in losses and severely hit revenues",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881345/Qatar-energy-minister-Kaabi-closure-of-Strait-of-Hormuz-has-caused-Qatar-billions-in-losses-and-severely-hit-revenues.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-05T08:45:02.0000000+00:00",
+      "title": "UK MI6 spy chief Metreweli: Iran's aggressive actions could reignite war",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881332/UK-MI6-spy-chief-Metreweli-Irans-aggressive-actions-could-reignite-war.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-05T07:32:53.0000000+00:00",
+      "title": "Iran's Revolutionary Guards navy: It seized U.S. unmanned vessel overnight - Iranian state media",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9881300/Irans-Revolutionary-Guards-navy-It-seized-US-unmanned-vessel-overnight---Iranian-state-media.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-04T22:58:35.0000000+00:00",
+      "title": "An F-16 jet fighter crashed near the Strait of Hormuz on Friday: pilot rescued by US drone boat - WSJ",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9880943/An-F-16-jet-fighter-crashed-near-the-Strait-of-Hormuz-on-Friday-pilot-rescued-by-US-drone-boat---WSJ.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    }
+  ],
+  "fed": [
+    {
+      "t": "2026-11-24T19:00:00.0000000+00:00",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+    },
+    {
+      "t": "2026-11-18T19:00:00.0000000+00:00",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
+    },
+    {
+      "t": "2026-11-12T17:45:00.0000000+00:00",
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+    }
+  ]
+}

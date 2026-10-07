@@ -1,0 +1,40 @@
+{
+  "bias": "bearish",
+  "strength": "moderate",
+  "score": -39,
+  "price": 3578.07,
+  "updated": 1798891632000,
+  "components": [
+    {
+      "name": "Real yields (20d)",
+      "value": "+2 bp",
+      "s": -0.08
+    },
+    {
+      "name": "Dollar index (20d)",
+      "value": "+2.5%",
+      "s": -1.0
+    },
+    {
+      "name": "Trend",
+      "value": "Below 50d & 200d",
+      "s": -1.0
+    },
+    {
+      "name": "Momentum (5d)",
+      "value": "-0.6%",
+      "s": -0.242
+    },
+    {
+      "name": "News flow (72h)",
+      "value": "18 bearish / 24 bullish",
+      "s": 0.337
+    },
+    {
+      "name": "Fund positioning",
+      "value": "24th pct (3y)",
+      "s": 0.0
+    }
+  ],
+  "flip": "Gold price at the close of the session on January 2nd: Strong increase, more major banks forecast gold price to reach 4,500 USD/ounce. Markets haven't traded since this headline yet. Watch the reaction at the open."
+}

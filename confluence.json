@@ -1,0 +1,54 @@
+{
+  "updated": 1798891928068,
+  "price": 3578.07,
+  "basis": 10.8,
+  "votes": {
+    "fed": {
+      "state": "mixed",
+      "label": "No change in Fed pricing",
+      "detail": "2Y Treasury 4.83% (-2 bp over 5 sessions, as of 2026-12-30). Not enough movement to count.",
+      "value": "-2 bp"
+    },
+    "rates": {
+      "state": "bear",
+      "label": "Dollar rising, yields rising",
+      "detail": "A rising dollar and rising yields are what usually push gold down. DXY 107.45 rising (+1.30% 1w, 4H up); US10Y 5.2% rising (+16 bp 3d).",
+      "value": "headwind"
+    },
+    "price": {
+      "state": "mixed",
+      "label": "Range",
+      "detail": "No clear 4H trend. A 4H close above 3580.2 turns it bullish; below 3508.6 turns it bearish.",
+      "value": "range"
+    }
+  },
+  "tie": {
+    "oil": {
+      "state": "mixed",
+      "label": "Oil flat",
+      "detail": "WTI 80.64 (-0.4% 1w).",
+      "value": ""
+    },
+    "stocks": {
+      "state": "mixed",
+      "label": "Stocks calm",
+      "detail": "S&P futures 7,306 (-2.5% 1w). No panic selling, so no forced gold selling either.",
+      "value": ""
+    },
+    "news": {
+      "state": "bull",
+      "label": "Headlines: 18 bearish / 24 bullish",
+      "detail": "Headline tone over 72 h (about 79% accurate). Scheduled Fed and data events matter much more than articles.",
+      "value": ""
+    }
+  },
+  "levels": {
+    "trend": "range",
+    "swingHigh": 3580.2,
+    "prevHigh": 3572.2,
+    "swingLow": 3508.6,
+    "prevLow": 3530.5,
+    "broken": null,
+    "retest": false
+  }
+}

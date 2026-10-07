@@ -1,0 +1,54 @@
+{
+  "updated": 1797700333400,
+  "price": 3657.9,
+  "basis": 20.0,
+  "votes": {
+    "fed": {
+      "state": "bear",
+      "label": "Hikes being priced in",
+      "detail": "2Y Treasury 4.81% (+7 bp over 5 sessions, as of 2026-12-18). Markets expect a tougher Fed, which weighs on gold.",
+      "value": "+7 bp"
+    },
+    "rates": {
+      "state": "bear",
+      "label": "Dollar rising, yields rising",
+      "detail": "A rising dollar and rising yields are what usually push gold down. DXY 106.44 rising (+0.90% 1w, 4H up); US10Y 4.979% rising (+14 bp 3d).",
+      "value": "headwind"
+    },
+    "price": {
+      "state": "bear",
+      "label": "Broke down + retest failed",
+      "detail": "4H closed below the last higher low (3659.5), rallied back to it and was rejected. That's the retest entry.",
+      "value": "structure shift"
+    }
+  },
+  "tie": {
+    "oil": {
+      "state": "bear",
+      "label": "Oil rising",
+      "detail": "WTI 80.69 (+4.5% 1w): more inflation pressure, more reason for the Fed to stay tight.",
+      "value": ""
+    },
+    "stocks": {
+      "state": "mixed",
+      "label": "Stocks calm",
+      "detail": "S&P futures 7,372 (+4.3% 1w). No panic selling, so no forced gold selling either.",
+      "value": ""
+    },
+    "news": {
+      "state": "bear",
+      "label": "Headlines: 36 bearish / 20 bullish",
+      "detail": "Headline tone over 72 h (about 79% accurate). Scheduled Fed and data events matter much more than articles.",
+      "value": ""
+    }
+  },
+  "levels": {
+    "trend": "broke-down",
+    "swingHigh": 3719.1,
+    "prevHigh": 3728.2,
+    "swingLow": 3659.5,
+    "prevLow": 3612.7,
+    "broken": 3659.5,
+    "retest": true
+  }
+}

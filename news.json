@@ -1,0 +1,118 @@
+{
+  "updated": 1797700329811,
+  "counts": {
+    "l5": 1,
+    "l4": 8,
+    "l3": 24,
+    "low": 18
+  },
+  "items": [
+    {
+      "t": "2026-12-18T17:50:42.0000000+00:00",
+      "title": "European shares gain as investors digest ECB rate decision",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5",
+      "level": 5,
+      "kind": "Fed decision",
+      "topic": "fomc"
+    },
+    {
+      "t": "2026-12-19T15:51:56.0000000+00:00",
+      "title": "IRGC navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning - Iranian state media",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9901908/IRGC-navy-four-tankers-ablaze-after-explosions-in-Strait-of-Hormuz-since-Saturday-morning---Iranian-state-media.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-19T11:00:03.0000000+00:00",
+      "title": "Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9901801/Senior-US-lawmaker-Chris-Coons-hearing-on-Iran-war-origins-expected-early-in-new-Congress.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-19T02:21:46.0000000+00:00",
+      "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+      "level": 4,
+      "kind": "US data release",
+      "topic": "cpi"
+    },
+    {
+      "t": "2026-12-18T21:44:25.0000000+00:00",
+      "title": "South Korea's Lee: South Korea aims for a defense spending increase to 3.5% of GDP.",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9901335/South-Koreas-Lee-South-Korea-aims-for-a-defense-spending-increase-to-35-of-GDP.aspx",
+      "level": 4,
+      "kind": "US data release",
+      "topic": "gdp"
+    },
+    {
+      "t": "2026-12-18T13:23:04.0000000+00:00",
+      "title": "WH Sr. Adviser Hassett: China 2025 rare-earths threat risked us 20% GDP drop",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9900770/WH-Sr-Adviser-Hassett-China-2025-rare-earths-threat-risked-us-20-GDP-drop.aspx?xy=rss",
+      "level": 4,
+      "kind": "US data release",
+      "topic": "gdp"
+    },
+    {
+      "t": "2026-12-18T13:18:01.0000000+00:00",
+      "title": "White House NEC Director Hassett: Trailing 6-month top-line CPI was only 1.9%",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9900766/White-House-NEC-Director-Hassett-Trailing-6-month-top-line-CPI-was-only-19.aspx?xy=rss",
+      "level": 4,
+      "kind": "US data release",
+      "topic": "cpi"
+    },
+    {
+      "t": "2026-12-18T12:26:52.0000000+00:00",
+      "title": "Wall Street brokerages shift BoE rate hike bets to February",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQektmZk1sX2ljZzAtT1ZSajRZMWE3NGMtVW5IUXVMdDM5UFpISGt6dmhnRVNUY1ZsRk5UaDdDMktvQVpkRmhXdUNmcnhWVnN3STlsLTdFb1BsZlA1cm9yb1pXZWExNUZnWlQ5NGpSTFhrVUpIN3dHT3FrRUs0ZzJhUVMwamdoU3dQbTh2Tml4TWdITDQ1RjdHUTNxci1STGNtVC0xcnVCelZfcVY0U3hmNkpldjFlSTVoQUF0eDl3?oc=5",
+      "level": 3,
+      "kind": "Rate-bet shift",
+      "topic": "fedbets"
+    },
+    {
+      "t": "2026-12-19T14:40:29.0000000+00:00",
+      "title": "Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9901886/Iran-blocks-vessel-traffic-in-Strait-of-Hormuz-until-Sunday-morning-due-to-high-winds-and-rough-seas-state-media.aspx",
+      "level": 3,
+      "kind": "War background",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-19T13:57:57.0000000+00:00",
+      "title": "Yemen's Houthis: hit al Madaya power station in Saudi Arabia's Jazan region for second time; no Saudi confirmation",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9901871/Yemens-Houthis-hit-al-Madaya-power-station-in-Saudi-Arabias-Jazan-region-for-second-time-no-Saudi-confirmation.aspx",
+      "level": 3,
+      "kind": "War background",
+      "topic": "mideast"
+    }
+  ],
+  "fed": [
+    {
+      "t": "2026-12-09T19:00:00.0000000+00:00",
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "t": "2026-12-09T19:00:00.0000000+00:00",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "t": "2026-11-24T19:00:00.0000000+00:00",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+    }
+  ]
+}

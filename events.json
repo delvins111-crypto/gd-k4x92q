@@ -1,0 +1,89 @@
+{
+  "updated": 1797700329811,
+  "items": [
+    {
+      "t": "2026-12-15T20:30:00.0000000+07:00",
+      "title": "Core PPI m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "revision": "",
+      "better": 0,
+      "topic": "ppi"
+    },
+    {
+      "t": "2026-12-15T20:30:00.0000000+07:00",
+      "title": "PPI m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "-0.1%",
+      "previous": "0.3%",
+      "revision": "",
+      "better": 0,
+      "topic": "ppi"
+    },
+    {
+      "t": "2026-12-16T20:30:00.0000000+07:00",
+      "title": "Core Retail Sales m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
+      "revision": "",
+      "better": 0,
+      "topic": "retail"
+    },
+    {
+      "t": "2026-12-16T20:30:00.0000000+07:00",
+      "title": "Retail Sales m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "revision": "",
+      "better": 0,
+      "topic": "retail"
+    },
+    {
+      "t": "2026-12-17T20:30:00.0000000+07:00",
+      "title": "Philly Fed Manufacturing Index",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "12.3",
+      "previous": "6.3",
+      "revision": "",
+      "better": 0,
+      "topic": null
+    },
+    {
+      "t": "2026-12-18T22:00:00.0000000+07:00",
+      "title": "Revised UoM Consumer Sentiment",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "55.8",
+      "previous": "55.7",
+      "revision": "",
+      "better": 0,
+      "topic": "sentiment"
+    },
+    {
+      "t": "2026-12-18T22:00:00.0000000+07:00",
+      "title": "Revised UoM Inflation Expectations",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "",
+      "previous": "3.5%",
+      "revision": "",
+      "better": 0,
+      "topic": "sentiment"
+    }
+  ]
+}

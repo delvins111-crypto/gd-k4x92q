@@ -1,0 +1,40 @@
+{
+  "bias": "bearish",
+  "strength": "moderate",
+  "score": -55,
+  "price": 3657.9,
+  "updated": 1797700046000,
+  "components": [
+    {
+      "name": "Real yields (20d)",
+      "value": "-4 bp",
+      "s": 0.16
+    },
+    {
+      "name": "Dollar index (20d)",
+      "value": "+2.3%",
+      "s": -1.0
+    },
+    {
+      "name": "Trend",
+      "value": "Below 50d & 200d",
+      "s": -1.0
+    },
+    {
+      "name": "Momentum (5d)",
+      "value": "-1.8%",
+      "s": -0.703
+    },
+    {
+      "name": "News flow (72h)",
+      "value": "36 bearish / 20 bullish",
+      "s": -0.494
+    },
+    {
+      "name": "Fund positioning",
+      "value": "28th pct (3y)",
+      "s": 0.0
+    }
+  ],
+  "flip": "Gold’s resilience faces another test as U.S. dollar hits 21-month high. Gold rose $4 (+0.1%) since this headline. Little reaction so far, so the bearish bias is holding."
+}

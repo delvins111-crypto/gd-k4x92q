@@ -1,0 +1,54 @@
+{
+  "updated": 1797073930299,
+  "price": 3732.06,
+  "basis": 11.6,
+  "votes": {
+    "fed": {
+      "state": "mixed",
+      "label": "No change in Fed pricing",
+      "detail": "2Y Treasury 4.74% (-5 bp over 5 sessions, as of 2026-12-11). Not enough movement to count.",
+      "value": "-5 bp"
+    },
+    "rates": {
+      "state": "mixed",
+      "label": "Dollar rising, yields falling",
+      "detail": "The dollar and yields disagree, so they cancel out. DXY 105.49 rising (+0.52% 1w, 4H up); US10Y 4.883% falling (-12 bp 3d).",
+      "value": "split"
+    },
+    "price": {
+      "state": "bear",
+      "label": "Downtrend",
+      "detail": "4H is making lower highs and lower lows. Sell rallies; the downtrend breaks on a 4H close above 3751.5.",
+      "value": "LH + LL"
+    }
+  },
+  "tie": {
+    "oil": {
+      "state": "bull",
+      "label": "Oil falling",
+      "detail": "WTI 77.20 (-7.2% 1w): less energy inflation, less reason for the Fed to hike.",
+      "value": ""
+    },
+    "stocks": {
+      "state": "mixed",
+      "label": "Stocks calm",
+      "detail": "S&P futures 7,069 (-3.2% 1w). No panic selling, so no forced gold selling either.",
+      "value": ""
+    },
+    "news": {
+      "state": "mixed",
+      "label": "Headlines: 26 bearish / 31 bullish",
+      "detail": "Headline tone over 72 h (about 79% accurate). Scheduled Fed and data events matter much more than articles.",
+      "value": ""
+    }
+  },
+  "levels": {
+    "trend": "down",
+    "swingHigh": 3751.5,
+    "prevHigh": 3846.4,
+    "swingLow": 3650.7,
+    "prevLow": 3728.4,
+    "broken": null,
+    "retest": false
+  }
+}

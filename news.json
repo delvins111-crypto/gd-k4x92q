@@ -1,0 +1,118 @@
+{
+  "updated": 1797073926511,
+  "counts": {
+    "l5": 1,
+    "l4": 8,
+    "l3": 28,
+    "low": 19
+  },
+  "items": [
+    {
+      "t": "2026-12-11T16:14:15.0000000+00:00",
+      "title": "Traders mostly erase wagers on more than two Fed hikes in 2027.",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9890643/Traders-mostly-erase-wagers-on-more-than-two-Fed-hikes-in-2027.aspx?xy=rss",
+      "level": 5,
+      "kind": "Fed decision",
+      "topic": "fomc"
+    },
+    {
+      "t": "2026-12-12T03:00:54.0000000+00:00",
+      "title": "Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western regions",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9891396/Saudi-led-coalition-intercepted-and-destroyed-two-drones-launched-by-Yemens-Houthis-towards-Riyadh-western-regions.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-11T16:26:10.0000000+00:00",
+      "title": "CENTCOM: US forces continue to enforce blockade against Iran.",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9890662/CENTCOM-US-forces-continue-to-enforce-blockade-against-Iran.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-11T15:17:59.0000000+00:00",
+      "title": "House Minority Leader Jeffries: Will move to end Iran war and also end tariffs in new Congress.",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9890564/House-Minority-Leader-Jeffries-Will-move-to-end-Iran-war-and-also-end-tariffs-in-new-Congress.aspx?xy=rss",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-11T09:48:58.0000000+00:00",
+      "title": "Iran's Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9890145/Irans-Revolutionary-Guards-Navy-Two-oil-tankers-hit-naval-mines-in-Strait-of-Hormuz-causing-explosions-and-fires---State-TV.aspx?xy=1",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-11T02:10:00.0000000+00:00",
+      "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-11T19:43:22.0000000+00:00",
+      "title": "Fed's Cook: Payroll signal has been hard to read, mainly watching the jobless rate right now.",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9890940/Feds-Cook-Payroll-signal-has-been-hard-to-read-mainly-watching-the-jobless-rate-right-now.aspx?xy=rss",
+      "level": 4,
+      "kind": "US data release",
+      "topic": "nfp"
+    },
+    {
+      "t": "2026-12-11T14:01:15.0000000+00:00",
+      "title": "US Sentiment: More Hawkish Fed, Inline CPI Gives Rise to 'Risk Off' - Sentiment",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9890424/US-Sentiment-More-Hawkish-Fed-Inline-CPI-Gives-Rise-to-Risk-Off---Sentiment.aspx?xy=rss",
+      "level": 4,
+      "kind": "US data release",
+      "topic": "cpi"
+    },
+    {
+      "t": "2026-12-11T20:45:45.0000000+00:00",
+      "title": "Fed's Cook says central bank has more rate hikes ahead of it",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+      "level": 3,
+      "kind": "Fed speaker",
+      "topic": "fedchair"
+    },
+    {
+      "t": "2026-12-11T20:01:14.0000000+00:00",
+      "title": "Fed's Waller says he read email on rate demands from Trump, and \"deleted it\"",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdvc1hKZ3VhODZSbFR5YlRQMGdseDBsMG5XblZxYVRKSGltRk9BMHFodmVGTHIwckoyQ1ViTzJKdERkNTVxUEFZNklaNzZoNnltcnJXY3NmbUZqUXRGcHZmdnlpUjBvZkNaNUg2R2VGQmtVQ3N1OFprTDc0Wi1NNU5nNTVKUXNpSVNfYjJvMlR5VE9hZ2NfZUVhaWxKeUVFQVF6ME5UWW4?oc=5",
+      "level": 3,
+      "kind": "Fed speaker",
+      "topic": "fedchair"
+    }
+  ],
+  "fed": [
+    {
+      "t": "2026-12-09T19:00:00.0000000+00:00",
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "t": "2026-12-09T19:00:00.0000000+00:00",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "t": "2026-11-24T19:00:00.0000000+00:00",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+    }
+  ]
+}

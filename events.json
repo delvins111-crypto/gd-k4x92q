@@ -1,0 +1,125 @@
+{
+  "updated": 1797073926511,
+  "items": [
+    {
+      "t": "2026-12-08T21:30:00.0000000+07:00",
+      "title": "Treasury Sec Bessent Speaks",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "revision": "",
+      "better": 0,
+      "topic": null
+    },
+    {
+      "t": "2026-12-10T02:00:00.0000000+07:00",
+      "title": "Federal Funds Rate",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "4.25%",
+      "previous": "4.00%",
+      "revision": "",
+      "better": 0,
+      "topic": "fomc"
+    },
+    {
+      "t": "2026-12-10T02:00:00.0000000+07:00",
+      "title": "FOMC Economic Projections",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "revision": "",
+      "better": 0,
+      "topic": "fomc"
+    },
+    {
+      "t": "2026-12-10T02:00:00.0000000+07:00",
+      "title": "FOMC Statement",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "revision": "",
+      "better": 0,
+      "topic": "fomc"
+    },
+    {
+      "t": "2026-12-10T02:30:00.0000000+07:00",
+      "title": "FOMC Press Conference",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "revision": "",
+      "better": 0,
+      "topic": "fomc"
+    },
+    {
+      "t": "2026-12-10T20:30:00.0000000+07:00",
+      "title": "Core CPI m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "revision": "",
+      "better": 0,
+      "topic": "cpi"
+    },
+    {
+      "t": "2026-12-10T20:30:00.0000000+07:00",
+      "title": "Core CPI y/y",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "2.9%",
+      "previous": "2.6%",
+      "revision": "",
+      "better": 0,
+      "topic": "cpi"
+    },
+    {
+      "t": "2026-12-10T20:30:00.0000000+07:00",
+      "title": "CPI m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "-0.1%",
+      "previous": "0.4%",
+      "revision": "",
+      "better": 0,
+      "topic": "cpi"
+    },
+    {
+      "t": "2026-12-10T20:30:00.0000000+07:00",
+      "title": "CPI y/y",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "3.7%",
+      "previous": "3.7%",
+      "revision": "",
+      "better": 0,
+      "topic": "cpi"
+    },
+    {
+      "t": "2026-12-12T02:00:00.0000000+07:00",
+      "title": "FOMC Member Waller Speaks",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "revision": "",
+      "better": 0,
+      "topic": "fedchair"
+    }
+  ]
+}

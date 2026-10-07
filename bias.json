@@ -1,0 +1,40 @@
+{
+  "bias": "bearish",
+  "strength": "moderate",
+  "score": -37,
+  "price": 3732.06,
+  "updated": 1797073643000,
+  "components": [
+    {
+      "name": "Real yields (20d)",
+      "value": "-7 bp",
+      "s": 0.28
+    },
+    {
+      "name": "Dollar index (20d)",
+      "value": "+2.3%",
+      "s": -1.0
+    },
+    {
+      "name": "Trend",
+      "value": "Below 50d & 200d",
+      "s": -1.0
+    },
+    {
+      "name": "Momentum (5d)",
+      "value": "-1.0%",
+      "s": -0.419
+    },
+    {
+      "name": "News flow (72h)",
+      "value": "26 bearish / 31 bullish",
+      "s": 0.071
+    },
+    {
+      "name": "Fund positioning",
+      "value": "19th pct (3y)",
+      "s": 0.0
+    }
+  ],
+  "flip": "Gold and silver prices in India, 12 December: Domestic rates fall amid selling pressure. Markets haven't traded since this headline yet. Watch the reaction at the open."
+}

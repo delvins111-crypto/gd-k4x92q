@@ -1,0 +1,118 @@
+{
+  "updated": 1798308722769,
+  "counts": {
+    "l5": 0,
+    "l4": 4,
+    "l3": 27,
+    "low": 2
+  },
+  "items": [
+    {
+      "t": "2026-12-25T11:52:13.0000000+00:00",
+      "title": "Airstrike hits ship trying to unload fuel at Yemen's Ras Isa port without authorization: two military sources",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9907988/Airstrike-hits-ship-trying-to-unload-fuel-at-Yemens-Ras-Isa-port-without-authorization-two-military-sources.aspx",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-25T07:41:01.0000000+00:00",
+      "title": "Saudi-led coalition: intercepted and destroyed Houthi drone launched towards Riyadh region",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9907915/Saudi-led-coalition-intercepted-and-destroyed-Houthi-drone-launched-towards-Riyadh-region.aspx",
+      "level": 4,
+      "kind": "War / geopolitics",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-25T22:43:30.0000000+00:00",
+      "title": "Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter - FT reporter on X",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9908098/Mayor-Vitali-Klitschko-Explosions-rattle-Ukrainian-capital-as-residents-urged-to-seek-shelter---FT-reporter-on-X.aspx?xy=rss",
+      "level": 3,
+      "kind": "War background",
+      "topic": "forecast"
+    },
+    {
+      "t": "2026-12-25T22:41:38.0000000+00:00",
+      "title": "Kyiv currently under ballistic missile strike: FT reporter on X",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9908097/Kyiv-currently-under-ballistic-missile-strike-FT-reporter-on-X.aspx?xy=rss",
+      "level": 3,
+      "kind": "War background",
+      "topic": "forecast"
+    },
+    {
+      "t": "2026-12-25T20:32:21.0000000+00:00",
+      "title": "Finland defence ministry: Russian military plane suspected of breaching Finnish airspace over Gulf of Finland on Friday",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9908084/Finland-defence-ministry-Russian-military-plane-suspected-of-breaching-Finnish-airspace-over-Gulf-of-Finland-on-Friday.aspx?xy=rss",
+      "level": 3,
+      "kind": "War background",
+      "topic": "forecast"
+    },
+    {
+      "t": "2026-12-25T19:33:48.0000000+00:00",
+      "title": "Iraq's Kataib Hezbollah says it struck US base in Kuwait Thursday - group's Telegram page",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9908078/Iraqs-Kataib-Hezbollah-says-it-struck-US-base-in-Kuwait-Thursday---groups-Telegram-page.aspx?xy=rss",
+      "level": 3,
+      "kind": "War background",
+      "topic": "mideast"
+    },
+    {
+      "t": "2026-12-25T19:05:48.0000000+00:00",
+      "title": "Serbian presidential frontrunner Saicic: cause of blast still unclear, too early to fault Russia",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9908075/Serbian-presidential-frontrunner-Saicic-cause-of-blast-still-unclear-too-early-to-fault-Russia.aspx?xy=rss",
+      "level": 3,
+      "kind": "War background",
+      "topic": "russia"
+    },
+    {
+      "t": "2026-12-25T14:16:06.0000000+00:00",
+      "title": "Russian central bank sets official rouble rate for December 26 at 81.9040 roubles per U.S. dollar (PVS rate - 82.0458)",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9908023/Russian-central-bank-sets-official-rouble-rate-for-December-26-at-819040-roubles-per-US-dollar-PVS-rate---820458.aspx?xy=rss",
+      "level": 3,
+      "kind": "War background",
+      "topic": "cbgold"
+    },
+    {
+      "t": "2026-12-25T13:56:55.0000000+00:00",
+      "title": "US European command: Christmas truce between Russia and Ukraine is holding",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9908018/US-European-command-Christmas-truce-between-Russia-and-Ukraine-is-holding.aspx",
+      "level": 3,
+      "kind": "War background",
+      "topic": "russia"
+    },
+    {
+      "t": "2026-12-25T12:18:45.0000000+00:00",
+      "title": "Finland's foreign minister: summoned Russian ambassador, reiterated demand for explanation over serious airspace violation",
+      "source": "FinancialJuice",
+      "link": "https://www.financialjuice.com/News/9907995/Finlands-foreign-minister-summoned-Russian-ambassador-reiterated-demand-for-explanation-over-serious-airspace-violation.aspx",
+      "level": 3,
+      "kind": "War background",
+      "topic": "forecast"
+    }
+  ],
+  "fed": [
+    {
+      "t": "2026-12-09T19:00:00.0000000+00:00",
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "t": "2026-12-09T19:00:00.0000000+00:00",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "t": "2026-11-24T19:00:00.0000000+00:00",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+    }
+  ]
+}

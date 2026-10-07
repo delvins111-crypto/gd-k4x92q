@@ -1,0 +1,53 @@
+{
+  "updated": 1798308722769,
+  "items": [
+    {
+      "t": "2026-12-22T22:00:00.0000000+07:00",
+      "title": "CB Consumer Confidence",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "101.6",
+      "previous": "103.3",
+      "revision": "",
+      "better": 0,
+      "topic": "sentiment"
+    },
+    {
+      "t": "2026-12-23T20:30:00.0000000+07:00",
+      "title": "Core PCE Price Index m/m",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "revision": "",
+      "better": 0,
+      "topic": "pce"
+    },
+    {
+      "t": "2026-12-23T20:30:00.0000000+07:00",
+      "title": "Final GDP q/q",
+      "cur": "USD",
+      "impact": "High",
+      "actual": "",
+      "forecast": "4.3%",
+      "previous": "4.3%",
+      "revision": "",
+      "better": 0,
+      "topic": "gdp"
+    },
+    {
+      "t": "2026-12-23T20:30:00.0000000+07:00",
+      "title": "Final GDP Price Index q/q",
+      "cur": "USD",
+      "impact": "Medium",
+      "actual": "",
+      "forecast": "1.9%",
+      "previous": "1.9%",
+      "revision": "",
+      "better": 0,
+      "topic": "gdp"
+    }
+  ]
+}

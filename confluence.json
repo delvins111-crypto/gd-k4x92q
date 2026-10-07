@@ -1,0 +1,54 @@
+{
+  "updated": 1798308724578,
+  "price": 3637.04,
+  "basis": 9.7,
+  "votes": {
+    "fed": {
+      "state": "mixed",
+      "label": "No change in Fed pricing",
+      "detail": "2Y Treasury 4.85% (+4 bp over 5 sessions, as of 2026-12-24). Not enough movement to count.",
+      "value": "4 bp"
+    },
+    "rates": {
+      "state": "mixed",
+      "label": "Dollar flat, yields flat",
+      "detail": "Neither is moving much. DXY 106.06 flat (-0.08% 1w, 4H range); US10Y 5.028% flat (+2 bp 3d).",
+      "value": "flat"
+    },
+    "price": {
+      "state": "bull",
+      "label": "Broke up + retest held",
+      "detail": "4H closed above the last lower high (3618.9), came back to it and held. That's the retest entry.",
+      "value": "structure shift"
+    }
+  },
+  "tie": {
+    "oil": {
+      "state": "mixed",
+      "label": "Oil flat",
+      "detail": "WTI 80.93 (+0.4% 1w).",
+      "value": ""
+    },
+    "stocks": {
+      "state": "mixed",
+      "label": "Stocks calm",
+      "detail": "S&P futures 7,494 (+3.4% 1w). No panic selling, so no forced gold selling either.",
+      "value": ""
+    },
+    "news": {
+      "state": "mixed",
+      "label": "Headlines: 22 bearish / 22 bullish",
+      "detail": "Headline tone over 72 h (about 79% accurate). Scheduled Fed and data events matter much more than articles.",
+      "value": ""
+    }
+  },
+  "levels": {
+    "trend": "broke-up",
+    "swingHigh": 3618.9,
+    "prevHigh": 3628.7,
+    "swingLow": 3571.9,
+    "prevLow": 3574.2,
+    "broken": 3618.9,
+    "retest": true
+  }
+}

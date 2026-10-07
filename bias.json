@@ -1,0 +1,40 @@
+{
+  "bias": "bearish",
+  "strength": "strong",
+  "score": -69,
+  "price": 3637.04,
+  "updated": 1798308462000,
+  "components": [
+    {
+      "name": "Real yields (20d)",
+      "value": "+14 bp",
+      "s": -0.56
+    },
+    {
+      "name": "Dollar index (20d)",
+      "value": "+2.3%",
+      "s": -1.0
+    },
+    {
+      "name": "Trend",
+      "value": "Below 50d & 200d",
+      "s": -1.0
+    },
+    {
+      "name": "Momentum (5d)",
+      "value": "-2.4%",
+      "s": -0.941
+    },
+    {
+      "name": "News flow (72h)",
+      "value": "22 bearish / 22 bullish",
+      "s": -0.097
+    },
+    {
+      "name": "Fund positioning",
+      "value": "26th pct (3y)",
+      "s": 0.0
+    }
+  ],
+  "flip": ""
+}
